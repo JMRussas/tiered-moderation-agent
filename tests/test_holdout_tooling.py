@@ -7,8 +7,6 @@ import subprocess
 import sys
 from pathlib import Path
 
-import pytest
-
 from harness import load_golden
 
 ROOT = Path(__file__).resolve().parents[1]

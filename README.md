@@ -179,8 +179,8 @@ clean-room. No viewer data, credentials, or captured chat is included. All
 fixtures are synthetic; the upstream deployment's behavior is described as
 historical context, not functionality shipped in this repository.
 
-The [label policy](evals/golden/README.md), [failure history](docs/failure-modes.md),
-and [review plan](docs/review-plan.md) explain the evaluation and design choices.
+The [label policy](evals/golden/README.md), [case study](docs/case-study.md),
+and [failure history](docs/failure-modes.md) explain the evaluation and design choices.
 
 ## License
 

@@ -12,6 +12,14 @@ jobs:
           enable-cache: true
       - run: uv sync --locked
 
+      - name: Lint
+        run: uvx ruff@0.17.8 check .
+
+      # Isolated so the optional `llm` imports resolve without adding them to
+      # the environment the tests run in.
+      - name: Type check
+        run: uv run --locked --isolated --extra llm pyright
+
       - name: Unit tests
         run: uv run pytest -q
 

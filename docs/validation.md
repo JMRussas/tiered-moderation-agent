@@ -2,8 +2,6 @@
 
 ## Step 1: evaluation artifacts, 2026-09-17
 
-Implements step 1 of [next-steps-plan.md](next-steps-plan.md).
-
 - 117 unit tests pass, including artifact structure, per-repeat gate
   failures, fallback status accounting, gate reconstruction from saved
   counts, unavailable-provenance marking, no fixture text in artifacts, and
@@ -23,8 +21,7 @@ These numbers describe the synthetic golden set and one machine.
 
 ## Review-fix validation, 2026-09-17
 
-All six review findings are addressed. The implementation plan is in
-[review-plan.md](review-plan.md).
+All six review findings are addressed.
 
 ## Deterministic checks
 

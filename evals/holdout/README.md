@@ -1,6 +1,6 @@
 # Holdout set protocol
 
-Step 2 of [the plan](../../docs/next-steps-plan.md). The golden set was written
+The golden set was written
 alongside the lexicon, so its numbers partly measure the lexicon reading
 itself back. This set exists to answer one question: **does the pipeline
 generalize to messages nobody wrote with the implementation in view?**

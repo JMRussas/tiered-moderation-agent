@@ -12,7 +12,6 @@ import pytest
 
 from tiermod import t0
 
-
 # --- The escalation contract ---------------------------------------------
 # The single most important property in this module: T0 may be wrong, but it
 # must not be wrong *and* confident.

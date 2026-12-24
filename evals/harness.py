@@ -24,8 +24,14 @@ sys.path.insert(0, str(ROOT / "evals"))
 
 from metrics import SLICES, Report, evaluate  # noqa: E402
 from report import (  # noqa: E402
-    Artifact, Repeat, T0Pass, T1Accounting, collect_provenance, message_outcome,
-    metrics_to_dict, summarize_latency,
+    Artifact,
+    Repeat,
+    T0Pass,
+    T1Accounting,
+    collect_provenance,
+    message_outcome,
+    metrics_to_dict,
+    summarize_latency,
 )
 from tiermod import t0  # noqa: E402
 from tiermod.schema import Label, Message, Verdict  # noqa: E402
